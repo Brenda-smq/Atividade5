@@ -79,3 +79,18 @@ a {
 a:hover {
     color: #f2f4f8;
 }
+
+label,
+input {
+    display: block; /* cada um na sua linha */
+    margin-bottom: 8px;
+}
+
+button {
+    background-color: #3d3bf3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer; /* mãozinha ao passar o mouse */
+}
